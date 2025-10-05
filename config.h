@@ -1,0 +1,1 @@
+#define MAX_TILT_ANGLE 45.0
